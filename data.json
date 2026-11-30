@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/11/29 08:17:47",
+  "lastUpdate": "2026/11/30 09:26:41",
   "trends": [
     {
       "type": "new",
@@ -22,24 +22,24 @@
   ],
   "overview": {
     "marketSize": {
-      "value": "$12073亿",
-      "change": 12.9,
-      "changeText": "↑ 12.4% YoY"
+      "value": "$12234亿",
+      "change": 12.8,
+      "changeText": "↑ 13.0% YoY"
     },
     "ecpm": {
-      "value": "¥42.8",
-      "change": -0.9,
-      "changeText": "↓ 3.5% MoM"
+      "value": "¥43.2",
+      "change": -2.5,
+      "changeText": "↑ 0.0% MoM"
     },
     "aiRatio": {
-      "value": "46.0%",
-      "change": 11.9,
-      "changeText": "↑ 12.4% MoM"
+      "value": "45.7%",
+      "change": 21.1,
+      "changeText": "↑ 22.3% MoM"
     },
     "mobileRatio": {
-      "value": "77.6%",
-      "change": 2.9,
-      "changeText": "↑ 1.0% MoM"
+      "value": "77.0%",
+      "change": 2.4,
+      "changeText": "↑ 1.6% MoM"
     }
   },
   "marketShare": [
@@ -107,6 +107,39 @@
     }
   ],
   "updates": [
+    {
+      "id": "google-1796030801919",
+      "platform": "Google Ads",
+      "region": "overseas",
+      "date": "2026-11-30",
+      "type": "product",
+      "title": "上线新广告形式",
+      "content": "推出创新广告展示形式，提升用户互动率和转化效果。",
+      "impact": "高",
+      "source": "https://ads.google.com/updates"
+    },
+    {
+      "id": "x-1796030801919",
+      "platform": "X (Twitter)",
+      "region": "overseas",
+      "date": "2026-11-30",
+      "type": "ai",
+      "title": "推出AI生成式创意工具",
+      "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
+      "impact": "中",
+      "source": "https://business.twitter.com"
+    },
+    {
+      "id": "kuaishou-1796030801918",
+      "platform": "快手/磁力引擎",
+      "region": "domestic",
+      "date": "2026-11-30",
+      "type": "ai",
+      "title": "推出AI生成式创意工具",
+      "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
+      "impact": "中",
+      "source": "https://ad.kuaishou.com/news"
+    },
     {
       "id": "meta-1795940267835",
       "platform": "Meta",
@@ -1171,39 +1204,6 @@
       "type": "product",
       "title": "上线新广告形式",
       "content": "推出创新广告展示形式，提升用户互动率和转化效果。",
-      "impact": "中",
-      "source": "https://www.facebook.com/business/news"
-    },
-    {
-      "id": "douyin-1792042426859",
-      "platform": "抖音/巨量引擎",
-      "region": "domestic",
-      "date": "2026-10-15",
-      "type": "policy",
-      "title": "调整平台政策",
-      "content": "更新广告投放政策和规则，规范平台生态。",
-      "impact": "中",
-      "source": "https://www.oceanengine.com/news"
-    },
-    {
-      "id": "kuaishou-1792042426859",
-      "platform": "快手/磁力引擎",
-      "region": "domestic",
-      "date": "2026-10-15",
-      "type": "tool",
-      "title": "发布营销工具更新",
-      "content": "推出新版营销工具，优化广告主操作体验和效率。",
-      "impact": "低",
-      "source": "https://ad.kuaishou.com/news"
-    },
-    {
-      "id": "meta-1792042426859",
-      "platform": "Meta",
-      "region": "overseas",
-      "date": "2026-10-15",
-      "type": "ai",
-      "title": "推出AI生成式创意工具",
-      "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
       "impact": "中",
       "source": "https://www.facebook.com/business/news"
     }
