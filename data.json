@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/10 15:01:47",
+  "lastUpdate": "2026/12/11 16:03:51",
   "trends": [
     {
       "type": "new",
@@ -22,24 +22,24 @@
   ],
   "overview": {
     "marketSize": {
-      "value": "$12595亿",
-      "change": 12.6,
-      "changeText": "↑ 11.8% YoY"
+      "value": "$12604亿",
+      "change": 12.1,
+      "changeText": "↑ 12.9% YoY"
     },
     "ecpm": {
-      "value": "¥44.7",
-      "change": 0.6,
-      "changeText": "↓ 4.6% MoM"
+      "value": "¥42.3",
+      "change": -3.7,
+      "changeText": "↓ 0.6% MoM"
     },
     "aiRatio": {
-      "value": "45.7%",
-      "change": 14,
-      "changeText": "↑ 19.3% MoM"
+      "value": "46.3%",
+      "change": 24.7,
+      "changeText": "↑ 25.4% MoM"
     },
     "mobileRatio": {
-      "value": "77.5%",
-      "change": 2.4,
-      "changeText": "↑ 2.3% MoM"
+      "value": "80.0%",
+      "change": 2.7,
+      "changeText": "↑ 0.9% MoM"
     }
   },
   "marketShare": [
@@ -107,6 +107,39 @@
     }
   ],
   "updates": [
+    {
+      "id": "douyin-1797005031311",
+      "platform": "抖音/巨量引擎",
+      "region": "domestic",
+      "date": "2026-12-11",
+      "type": "product",
+      "title": "上线新广告形式",
+      "content": "推出创新广告展示形式，提升用户互动率和转化效果。",
+      "impact": "低",
+      "source": "https://www.oceanengine.com/news"
+    },
+    {
+      "id": "meta-1797005031310",
+      "platform": "Meta",
+      "region": "overseas",
+      "date": "2026-12-11",
+      "type": "ai",
+      "title": "推出AI生成式创意工具",
+      "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
+      "impact": "低",
+      "source": "https://www.facebook.com/business/news"
+    },
+    {
+      "id": "xiaohongshu-1797005031310",
+      "platform": "小红书/聚光",
+      "region": "domestic",
+      "date": "2026-12-11",
+      "type": "policy",
+      "title": "调整平台政策",
+      "content": "更新广告投放政策和规则，规范平台生态。",
+      "impact": "中",
+      "source": "https://ad.xiaohongshu.com/news"
+    },
     {
       "id": "tencent-1796914907962",
       "platform": "腾讯广告",
@@ -1173,39 +1206,6 @@
       "content": "推出创新广告展示形式，提升用户互动率和转化效果。",
       "impact": "高",
       "source": "https://ad.bilibili.com/news"
-    },
-    {
-      "id": "xiaohongshu-1792906860578",
-      "platform": "小红书/聚光",
-      "region": "domestic",
-      "date": "2026-10-25",
-      "type": "tool",
-      "title": "发布营销工具更新",
-      "content": "推出新版营销工具，优化广告主操作体验和效率。",
-      "impact": "高",
-      "source": "https://ad.xiaohongshu.com/news"
-    },
-    {
-      "id": "google-1792906860578",
-      "platform": "Google Ads",
-      "region": "overseas",
-      "date": "2026-10-25",
-      "type": "tool",
-      "title": "发布营销工具更新",
-      "content": "推出新版营销工具，优化广告主操作体验和效率。",
-      "impact": "低",
-      "source": "https://ads.google.com/updates"
-    },
-    {
-      "id": "xiaohongshu-1792906860577",
-      "platform": "小红书/聚光",
-      "region": "domestic",
-      "date": "2026-10-25",
-      "type": "product",
-      "title": "上线新广告形式",
-      "content": "推出创新广告展示形式，提升用户互动率和转化效果。",
-      "impact": "低",
-      "source": "https://ad.xiaohongshu.com/news"
     }
   ],
   "reports": [
