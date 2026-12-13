@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/12 15:21:07",
+  "lastUpdate": "2026/12/13 14:08:13",
   "trends": [
     {
       "type": "new",
@@ -22,24 +22,24 @@
   ],
   "overview": {
     "marketSize": {
-      "value": "$12588亿",
-      "change": 12.6,
-      "changeText": "↑ 12.5% YoY"
+      "value": "$12659亿",
+      "change": 11.5,
+      "changeText": "↑ 12.9% YoY"
     },
     "ecpm": {
-      "value": "¥40.6",
-      "change": -3,
-      "changeText": "↓ 0.9% MoM"
+      "value": "¥41.2",
+      "change": -3.8,
+      "changeText": "↑ 3.3% MoM"
     },
     "aiRatio": {
-      "value": "46.6%",
-      "change": 16.5,
-      "changeText": "↑ 18.8% MoM"
+      "value": "47.6%",
+      "change": 20.9,
+      "changeText": "↑ 11.5% MoM"
     },
     "mobileRatio": {
       "value": "78.9%",
-      "change": 2.6,
-      "changeText": "↑ 2.0% MoM"
+      "change": 1.2,
+      "changeText": "↑ 1.0% MoM"
     }
   },
   "marketShare": [
@@ -107,6 +107,28 @@
     }
   ],
   "updates": [
+    {
+      "id": "meta-1797170893623",
+      "platform": "Meta",
+      "region": "overseas",
+      "date": "2026-12-13",
+      "type": "data",
+      "title": "优化投放算法",
+      "content": "升级智能投放系统，提升广告投放精准度和ROI。",
+      "impact": "低",
+      "source": "https://www.facebook.com/business/news"
+    },
+    {
+      "id": "meta-1797170893623",
+      "platform": "Meta",
+      "region": "overseas",
+      "date": "2026-12-13",
+      "type": "policy",
+      "title": "调整平台政策",
+      "content": "更新广告投放政策和规则，规范平台生态。",
+      "impact": "高",
+      "source": "https://www.facebook.com/business/news"
+    },
     {
       "id": "xiaohongshu-1797088867871",
       "platform": "小红书/聚光",
@@ -1184,28 +1206,6 @@
       "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
       "impact": "高",
       "source": "https://ad.xiaohongshu.com/news"
-    },
-    {
-      "id": "kuaishou-1793080715086",
-      "platform": "快手/磁力引擎",
-      "region": "domestic",
-      "date": "2026-10-27",
-      "type": "ai",
-      "title": "推出AI生成式创意工具",
-      "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
-      "impact": "低",
-      "source": "https://ad.kuaishou.com/news"
-    },
-    {
-      "id": "meta-1792993554975",
-      "platform": "Meta",
-      "region": "overseas",
-      "date": "2026-10-26",
-      "type": "data",
-      "title": "优化投放算法",
-      "content": "升级智能投放系统，提升广告投放精准度和ROI。",
-      "impact": "高",
-      "source": "https://www.facebook.com/business/news"
     }
   ],
   "reports": [
