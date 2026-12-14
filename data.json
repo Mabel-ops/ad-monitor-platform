@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/13 14:08:13",
+  "lastUpdate": "2026/12/14 15:15:30",
   "trends": [
     {
       "type": "new",
@@ -22,24 +22,24 @@
   ],
   "overview": {
     "marketSize": {
-      "value": "$12659亿",
-      "change": 11.5,
-      "changeText": "↑ 12.9% YoY"
+      "value": "$12622亿",
+      "change": 12.7,
+      "changeText": "↑ 11.8% YoY"
     },
     "ecpm": {
-      "value": "¥41.2",
-      "change": -3.8,
-      "changeText": "↑ 3.3% MoM"
+      "value": "¥48.5",
+      "change": 3.4,
+      "changeText": "↓ 5.0% MoM"
     },
     "aiRatio": {
-      "value": "47.6%",
-      "change": 20.9,
-      "changeText": "↑ 11.5% MoM"
+      "value": "46.7%",
+      "change": 18.3,
+      "changeText": "↑ 12.6% MoM"
     },
     "mobileRatio": {
-      "value": "78.9%",
-      "change": 1.2,
-      "changeText": "↑ 1.0% MoM"
+      "value": "76.0%",
+      "change": 1.9,
+      "changeText": "↑ 0.8% MoM"
     }
   },
   "marketShare": [
@@ -107,6 +107,39 @@
     }
   ],
   "updates": [
+    {
+      "id": "tencent-1797261330627",
+      "platform": "腾讯广告",
+      "region": "domestic",
+      "date": "2026-12-14",
+      "type": "product",
+      "title": "上线新广告形式",
+      "content": "推出创新广告展示形式，提升用户互动率和转化效果。",
+      "impact": "中",
+      "source": "https://e.qq.com/ads/news"
+    },
+    {
+      "id": "douyin-1797261330627",
+      "platform": "抖音/巨量引擎",
+      "region": "domestic",
+      "date": "2026-12-14",
+      "type": "policy",
+      "title": "调整平台政策",
+      "content": "更新广告投放政策和规则，规范平台生态。",
+      "impact": "中",
+      "source": "https://www.oceanengine.com/news"
+    },
+    {
+      "id": "kuaishou-1797261330627",
+      "platform": "快手/磁力引擎",
+      "region": "domestic",
+      "date": "2026-12-14",
+      "type": "product",
+      "title": "上线新广告形式",
+      "content": "推出创新广告展示形式，提升用户互动率和转化效果。",
+      "impact": "高",
+      "source": "https://ad.kuaishou.com/news"
+    },
     {
       "id": "meta-1797170893623",
       "platform": "Meta",
@@ -1168,39 +1201,6 @@
       "platform": "小红书/聚光",
       "region": "domestic",
       "date": "2026-10-29",
-      "type": "ai",
-      "title": "推出AI生成式创意工具",
-      "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
-      "impact": "高",
-      "source": "https://ad.xiaohongshu.com/news"
-    },
-    {
-      "id": "meta-1793169445554",
-      "platform": "Meta",
-      "region": "overseas",
-      "date": "2026-10-28",
-      "type": "policy",
-      "title": "调整平台政策",
-      "content": "更新广告投放政策和规则，规范平台生态。",
-      "impact": "高",
-      "source": "https://www.facebook.com/business/news"
-    },
-    {
-      "id": "meta-1793169445554",
-      "platform": "Meta",
-      "region": "overseas",
-      "date": "2026-10-28",
-      "type": "ai",
-      "title": "推出AI生成式创意工具",
-      "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
-      "impact": "低",
-      "source": "https://www.facebook.com/business/news"
-    },
-    {
-      "id": "xiaohongshu-1793169445554",
-      "platform": "小红书/聚光",
-      "region": "domestic",
-      "date": "2026-10-28",
       "type": "ai",
       "title": "推出AI生成式创意工具",
       "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
