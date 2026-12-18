@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/17 06:52:22",
+  "lastUpdate": "2026/12/18 06:13:56",
   "trends": [
     {
       "type": "new",
@@ -22,24 +22,24 @@
   ],
   "overview": {
     "marketSize": {
-      "value": "$12602亿",
-      "change": 12.3,
-      "changeText": "↑ 12.1% YoY"
+      "value": "$12672亿",
+      "change": 11.4,
+      "changeText": "↑ 11.5% YoY"
     },
     "ecpm": {
-      "value": "¥45.5",
+      "value": "¥43.0",
       "change": 0.5,
-      "changeText": "↑ 6.4% MoM"
+      "changeText": "↑ 4.5% MoM"
     },
     "aiRatio": {
-      "value": "45.7%",
-      "change": 10.1,
-      "changeText": "↑ 20.9% MoM"
+      "value": "43.3%",
+      "change": 14.4,
+      "changeText": "↑ 11.9% MoM"
     },
     "mobileRatio": {
-      "value": "78.7%",
-      "change": 0.7,
-      "changeText": "↑ 0.1% MoM"
+      "value": "76.6%",
+      "change": 0.9,
+      "changeText": "↑ 1.0% MoM"
     }
   },
   "marketShare": [
@@ -107,6 +107,17 @@
     }
   ],
   "updates": [
+    {
+      "id": "tencent-1797574436805",
+      "platform": "腾讯广告",
+      "region": "domestic",
+      "date": "2026-12-18",
+      "type": "product",
+      "title": "上线新广告形式",
+      "content": "推出创新广告展示形式，提升用户互动率和转化效果。",
+      "impact": "高",
+      "source": "https://e.qq.com/ads/news"
+    },
     {
       "id": "xiaohongshu-1797490342347",
       "platform": "小红书/聚光",
@@ -1195,17 +1206,6 @@
       "content": "升级智能投放系统，提升广告投放精准度和ROI。",
       "impact": "高",
       "source": "https://business.twitter.com"
-    },
-    {
-      "id": "bilibili-1793603589338",
-      "platform": "B站商业化",
-      "region": "domestic",
-      "date": "2026-11-02",
-      "type": "ai",
-      "title": "推出AI生成式创意工具",
-      "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
-      "impact": "中",
-      "source": "https://ad.bilibili.com/news"
     }
   ],
   "reports": [
