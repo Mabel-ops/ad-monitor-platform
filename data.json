@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/18 06:13:56",
+  "lastUpdate": "2026/12/19 05:55:10",
   "trends": [
     {
       "type": "new",
@@ -22,24 +22,24 @@
   ],
   "overview": {
     "marketSize": {
-      "value": "$12672亿",
-      "change": 11.4,
-      "changeText": "↑ 11.5% YoY"
+      "value": "$12792亿",
+      "change": 11.7,
+      "changeText": "↑ 11.4% YoY"
     },
     "ecpm": {
-      "value": "¥43.0",
-      "change": 0.5,
-      "changeText": "↑ 4.5% MoM"
+      "value": "¥44.7",
+      "change": 3.3,
+      "changeText": "↓ 4.0% MoM"
     },
     "aiRatio": {
-      "value": "43.3%",
-      "change": 14.4,
-      "changeText": "↑ 11.9% MoM"
+      "value": "47.9%",
+      "change": 24.6,
+      "changeText": "↑ 22.6% MoM"
     },
     "mobileRatio": {
-      "value": "76.6%",
-      "change": 0.9,
-      "changeText": "↑ 1.0% MoM"
+      "value": "76.1%",
+      "change": 2.6,
+      "changeText": "↑ 0.8% MoM"
     }
   },
   "marketShare": [
@@ -107,6 +107,17 @@
     }
   ],
   "updates": [
+    {
+      "id": "bilibili-1797659710787",
+      "platform": "B站商业化",
+      "region": "domestic",
+      "date": "2026-12-19",
+      "type": "policy",
+      "title": "调整平台政策",
+      "content": "更新广告投放政策和规则，规范平台生态。",
+      "impact": "中",
+      "source": "https://ad.bilibili.com/news"
+    },
     {
       "id": "tencent-1797574436805",
       "platform": "腾讯广告",
@@ -1195,17 +1206,6 @@
       "content": "升级智能投放系统，提升广告投放精准度和ROI。",
       "impact": "中",
       "source": "https://ad.xiaohongshu.com/news"
-    },
-    {
-      "id": "x-1793691202706",
-      "platform": "X (Twitter)",
-      "region": "overseas",
-      "date": "2026-11-03",
-      "type": "data",
-      "title": "优化投放算法",
-      "content": "升级智能投放系统，提升广告投放精准度和ROI。",
-      "impact": "高",
-      "source": "https://business.twitter.com"
     }
   ],
   "reports": [
