@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/21 06:52:55",
+  "lastUpdate": "2026/12/22 07:18:19",
   "trends": [
     {
       "type": "new",
@@ -22,24 +22,24 @@
   ],
   "overview": {
     "marketSize": {
-      "value": "$12995亿",
-      "change": 11.8,
-      "changeText": "↑ 12.1% YoY"
+      "value": "$13151亿",
+      "change": 12.5,
+      "changeText": "↑ 12.3% YoY"
     },
     "ecpm": {
-      "value": "¥46.4",
-      "change": 2.6,
-      "changeText": "↑ 2.1% MoM"
+      "value": "¥42.0",
+      "change": 3.8,
+      "changeText": "↑ 1.9% MoM"
     },
     "aiRatio": {
-      "value": "43.9%",
-      "change": 17.8,
-      "changeText": "↑ 15.2% MoM"
+      "value": "47.4%",
+      "change": 27,
+      "changeText": "↑ 10.1% MoM"
     },
     "mobileRatio": {
-      "value": "79.7%",
-      "change": 0.2,
-      "changeText": "↑ 2.9% MoM"
+      "value": "78.6%",
+      "change": 2.4,
+      "changeText": "↑ 0.4% MoM"
     }
   },
   "marketShare": [
@@ -107,6 +107,17 @@
     }
   ],
   "updates": [
+    {
+      "id": "bilibili-1797923899527",
+      "platform": "B站商业化",
+      "region": "domestic",
+      "date": "2026-12-22",
+      "type": "ai",
+      "title": "推出AI生成式创意工具",
+      "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
+      "impact": "中",
+      "source": "https://ad.bilibili.com/news"
+    },
     {
       "id": "douyin-1797835975020",
       "platform": "抖音/巨量引擎",
@@ -1195,17 +1206,6 @@
       "content": "推出新版营销工具，优化广告主操作体验和效率。",
       "impact": "高",
       "source": "https://www.facebook.com/business/news"
-    },
-    {
-      "id": "tencent-1793950728004",
-      "platform": "腾讯广告",
-      "region": "domestic",
-      "date": "2026-11-06",
-      "type": "product",
-      "title": "上线新广告形式",
-      "content": "推出创新广告展示形式，提升用户互动率和转化效果。",
-      "impact": "中",
-      "source": "https://e.qq.com/ads/news"
     }
   ],
   "reports": [
