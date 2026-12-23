@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/22 07:18:19",
+  "lastUpdate": "2026/12/23 06:53:00",
   "trends": [
     {
       "type": "new",
@@ -22,24 +22,24 @@
   ],
   "overview": {
     "marketSize": {
-      "value": "$13151亿",
-      "change": 12.5,
-      "changeText": "↑ 12.3% YoY"
+      "value": "$13241亿",
+      "change": 11.6,
+      "changeText": "↑ 12.2% YoY"
     },
     "ecpm": {
-      "value": "¥42.0",
-      "change": 3.8,
-      "changeText": "↑ 1.9% MoM"
+      "value": "¥41.0",
+      "change": -2,
+      "changeText": "↑ 1.6% MoM"
     },
     "aiRatio": {
-      "value": "47.4%",
-      "change": 27,
-      "changeText": "↑ 10.1% MoM"
+      "value": "47.2%",
+      "change": 23,
+      "changeText": "↑ 27.2% MoM"
     },
     "mobileRatio": {
-      "value": "78.6%",
-      "change": 2.4,
-      "changeText": "↑ 0.4% MoM"
+      "value": "77.2%",
+      "change": 1.1,
+      "changeText": "↑ 1.0% MoM"
     }
   },
   "marketShare": [
@@ -107,6 +107,28 @@
     }
   ],
   "updates": [
+    {
+      "id": "xiaohongshu-1798008780933",
+      "platform": "小红书/聚光",
+      "region": "domestic",
+      "date": "2026-12-23",
+      "type": "data",
+      "title": "优化投放算法",
+      "content": "升级智能投放系统，提升广告投放精准度和ROI。",
+      "impact": "高",
+      "source": "https://ad.xiaohongshu.com/news"
+    },
+    {
+      "id": "meta-1798008780933",
+      "platform": "Meta",
+      "region": "overseas",
+      "date": "2026-12-23",
+      "type": "product",
+      "title": "上线新广告形式",
+      "content": "推出创新广告展示形式，提升用户互动率和转化效果。",
+      "impact": "高",
+      "source": "https://www.facebook.com/business/news"
+    },
     {
       "id": "bilibili-1797923899527",
       "platform": "B站商业化",
@@ -1184,28 +1206,6 @@
       "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
       "impact": "高",
       "source": "https://ads.google.com/updates"
-    },
-    {
-      "id": "x-1793950728005",
-      "platform": "X (Twitter)",
-      "region": "overseas",
-      "date": "2026-11-06",
-      "type": "data",
-      "title": "优化投放算法",
-      "content": "升级智能投放系统，提升广告投放精准度和ROI。",
-      "impact": "高",
-      "source": "https://business.twitter.com"
-    },
-    {
-      "id": "meta-1793950728005",
-      "platform": "Meta",
-      "region": "overseas",
-      "date": "2026-11-06",
-      "type": "tool",
-      "title": "发布营销工具更新",
-      "content": "推出新版营销工具，优化广告主操作体验和效率。",
-      "impact": "高",
-      "source": "https://www.facebook.com/business/news"
     }
   ],
   "reports": [
