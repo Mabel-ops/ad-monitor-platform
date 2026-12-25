@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/24 07:01:23",
+  "lastUpdate": "2026/12/25 07:23:37",
   "trends": [
     {
       "type": "new",
@@ -22,24 +22,24 @@
   ],
   "overview": {
     "marketSize": {
-      "value": "$13399亿",
-      "change": 12.8,
+      "value": "$13375亿",
+      "change": 11.5,
       "changeText": "↑ 11.1% YoY"
     },
     "ecpm": {
-      "value": "¥41.9",
-      "change": 2.4,
-      "changeText": "↓ 0.5% MoM"
+      "value": "¥47.2",
+      "change": -0.2,
+      "changeText": "↑ 6.6% MoM"
     },
     "aiRatio": {
-      "value": "47.2%",
-      "change": 11.6,
-      "changeText": "↑ 23.7% MoM"
+      "value": "44.9%",
+      "change": 21.2,
+      "changeText": "↑ 29.6% MoM"
     },
     "mobileRatio": {
-      "value": "78.6%",
-      "change": 2.4,
-      "changeText": "↑ 1.6% MoM"
+      "value": "77.2%",
+      "change": 2.8,
+      "changeText": "↑ 0.0% MoM"
     }
   },
   "marketShare": [
@@ -107,6 +107,28 @@
     }
   ],
   "updates": [
+    {
+      "id": "bilibili-1798183417229",
+      "platform": "B站商业化",
+      "region": "domestic",
+      "date": "2026-12-25",
+      "type": "data",
+      "title": "优化投放算法",
+      "content": "升级智能投放系统，提升广告投放精准度和ROI。",
+      "impact": "中",
+      "source": "https://ad.bilibili.com/news"
+    },
+    {
+      "id": "xiaohongshu-1798183417229",
+      "platform": "小红书/聚光",
+      "region": "domestic",
+      "date": "2026-12-25",
+      "type": "policy",
+      "title": "调整平台政策",
+      "content": "更新广告投放政策和规则，规范平台生态。",
+      "impact": "中",
+      "source": "https://ad.xiaohongshu.com/news"
+    },
     {
       "id": "kuaishou-1798095683673",
       "platform": "快手/磁力引擎",
@@ -1184,28 +1206,6 @@
       "content": "推出新版营销工具，优化广告主操作体验和效率。",
       "impact": "高",
       "source": "https://business.twitter.com"
-    },
-    {
-      "id": "xiaohongshu-1794209986395",
-      "platform": "小红书/聚光",
-      "region": "domestic",
-      "date": "2026-11-09",
-      "type": "data",
-      "title": "优化投放算法",
-      "content": "升级智能投放系统，提升广告投放精准度和ROI。",
-      "impact": "低",
-      "source": "https://ad.xiaohongshu.com/news"
-    },
-    {
-      "id": "kuaishou-1794209986395",
-      "platform": "快手/磁力引擎",
-      "region": "domestic",
-      "date": "2026-11-09",
-      "type": "policy",
-      "title": "调整平台政策",
-      "content": "更新广告投放政策和规则，规范平台生态。",
-      "impact": "低",
-      "source": "https://ad.kuaishou.com/news"
     }
   ],
   "reports": [
