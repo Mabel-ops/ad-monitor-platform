@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/26 06:58:33",
+  "lastUpdate": "2026/12/27 06:51:15",
   "trends": [
     {
       "type": "new",
@@ -22,24 +22,24 @@
   ],
   "overview": {
     "marketSize": {
-      "value": "$13401亿",
-      "change": 12.4,
-      "changeText": "↑ 12.0% YoY"
+      "value": "$13479亿",
+      "change": 11.6,
+      "changeText": "↑ 11.3% YoY"
     },
     "ecpm": {
-      "value": "¥42.2",
-      "change": -2.2,
-      "changeText": "↑ 1.2% MoM"
+      "value": "¥41.2",
+      "change": 1.2,
+      "changeText": "↓ 4.6% MoM"
     },
     "aiRatio": {
-      "value": "44.6%",
-      "change": 28,
-      "changeText": "↑ 11.3% MoM"
+      "value": "46.0%",
+      "change": 29.4,
+      "changeText": "↑ 21.1% MoM"
     },
     "mobileRatio": {
-      "value": "76.8%",
-      "change": 1.3,
-      "changeText": "↑ 0.8% MoM"
+      "value": "80.0%",
+      "change": 1.9,
+      "changeText": "↑ 1.0% MoM"
     }
   },
   "marketShare": [
@@ -107,6 +107,17 @@
     }
   ],
   "updates": [
+    {
+      "id": "meta-1798354275191",
+      "platform": "Meta",
+      "region": "overseas",
+      "date": "2026-12-27",
+      "type": "product",
+      "title": "上线新广告形式",
+      "content": "推出创新广告展示形式，提升用户互动率和转化效果。",
+      "impact": "中",
+      "source": "https://www.facebook.com/business/news"
+    },
     {
       "id": "xiaohongshu-1798268313115",
       "platform": "小红书/聚光",
@@ -1195,17 +1206,6 @@
       "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
       "impact": "低",
       "source": "https://e.qq.com/ads/news"
-    },
-    {
-      "id": "meta-1794382159210",
-      "platform": "Meta",
-      "region": "overseas",
-      "date": "2026-11-11",
-      "type": "policy",
-      "title": "调整平台政策",
-      "content": "更新广告投放政策和规则，规范平台生态。",
-      "impact": "高",
-      "source": "https://www.facebook.com/business/news"
     }
   ],
   "reports": [
