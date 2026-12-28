@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/27 06:51:15",
+  "lastUpdate": "2026/12/28 07:43:00",
   "trends": [
     {
       "type": "new",
@@ -22,24 +22,24 @@
   ],
   "overview": {
     "marketSize": {
-      "value": "$13479亿",
-      "change": 11.6,
-      "changeText": "↑ 11.3% YoY"
+      "value": "$13596亿",
+      "change": 11.7,
+      "changeText": "↑ 12.8% YoY"
     },
     "ecpm": {
-      "value": "¥41.2",
-      "change": 1.2,
-      "changeText": "↓ 4.6% MoM"
+      "value": "¥40.7",
+      "change": -1.4,
+      "changeText": "↑ 1.6% MoM"
     },
     "aiRatio": {
-      "value": "46.0%",
-      "change": 29.4,
-      "changeText": "↑ 21.1% MoM"
+      "value": "45.3%",
+      "change": 24.5,
+      "changeText": "↑ 14.2% MoM"
     },
     "mobileRatio": {
-      "value": "80.0%",
-      "change": 1.9,
-      "changeText": "↑ 1.0% MoM"
+      "value": "76.8%",
+      "change": 1.5,
+      "changeText": "↑ 1.2% MoM"
     }
   },
   "marketShare": [
@@ -107,6 +107,39 @@
     }
   ],
   "updates": [
+    {
+      "id": "xiaohongshu-1798443780124",
+      "platform": "小红书/聚光",
+      "region": "domestic",
+      "date": "2026-12-28",
+      "type": "data",
+      "title": "优化投放算法",
+      "content": "升级智能投放系统，提升广告投放精准度和ROI。",
+      "impact": "高",
+      "source": "https://ad.xiaohongshu.com/news"
+    },
+    {
+      "id": "douyin-1798443780124",
+      "platform": "抖音/巨量引擎",
+      "region": "domestic",
+      "date": "2026-12-28",
+      "type": "policy",
+      "title": "调整平台政策",
+      "content": "更新广告投放政策和规则，规范平台生态。",
+      "impact": "中",
+      "source": "https://www.oceanengine.com/news"
+    },
+    {
+      "id": "google-1798443780124",
+      "platform": "Google Ads",
+      "region": "overseas",
+      "date": "2026-12-28",
+      "type": "data",
+      "title": "优化投放算法",
+      "content": "升级智能投放系统，提升广告投放精准度和ROI。",
+      "impact": "高",
+      "source": "https://ads.google.com/updates"
+    },
     {
       "id": "meta-1798354275191",
       "platform": "Meta",
@@ -1173,39 +1206,6 @@
       "content": "推出新版营销工具，优化广告主操作体验和效率。",
       "impact": "低",
       "source": "https://www.oceanengine.com/news"
-    },
-    {
-      "id": "meta-1794470224677",
-      "platform": "Meta",
-      "region": "overseas",
-      "date": "2026-11-12",
-      "type": "data",
-      "title": "优化投放算法",
-      "content": "升级智能投放系统，提升广告投放精准度和ROI。",
-      "impact": "高",
-      "source": "https://www.facebook.com/business/news"
-    },
-    {
-      "id": "meta-1794470224677",
-      "platform": "Meta",
-      "region": "overseas",
-      "date": "2026-11-12",
-      "type": "ai",
-      "title": "推出AI生成式创意工具",
-      "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
-      "impact": "低",
-      "source": "https://www.facebook.com/business/news"
-    },
-    {
-      "id": "tencent-1794382159210",
-      "platform": "腾讯广告",
-      "region": "domestic",
-      "date": "2026-11-11",
-      "type": "ai",
-      "title": "推出AI生成式创意工具",
-      "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
-      "impact": "低",
-      "source": "https://e.qq.com/ads/news"
     }
   ],
   "reports": [
