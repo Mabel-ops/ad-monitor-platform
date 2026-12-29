@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/28 07:43:00",
+  "lastUpdate": "2026/12/29 07:53:07",
   "trends": [
     {
       "type": "new",
@@ -22,24 +22,24 @@
   ],
   "overview": {
     "marketSize": {
-      "value": "$13596亿",
-      "change": 11.7,
-      "changeText": "↑ 12.8% YoY"
+      "value": "$13673亿",
+      "change": 11.2,
+      "changeText": "↑ 11.2% YoY"
     },
     "ecpm": {
-      "value": "¥40.7",
-      "change": -1.4,
-      "changeText": "↑ 1.6% MoM"
+      "value": "¥43.1",
+      "change": -2.9,
+      "changeText": "↑ 6.8% MoM"
     },
     "aiRatio": {
-      "value": "45.3%",
-      "change": 24.5,
-      "changeText": "↑ 14.2% MoM"
+      "value": "46.9%",
+      "change": 14.8,
+      "changeText": "↑ 23.2% MoM"
     },
     "mobileRatio": {
-      "value": "76.8%",
-      "change": 1.5,
-      "changeText": "↑ 1.2% MoM"
+      "value": "77.8%",
+      "change": 2.7,
+      "changeText": "↑ 2.6% MoM"
     }
   },
   "marketShare": [
@@ -107,6 +107,17 @@
     }
   ],
   "updates": [
+    {
+      "id": "meta-1798530787442",
+      "platform": "Meta",
+      "region": "overseas",
+      "date": "2026-12-29",
+      "type": "ai",
+      "title": "推出AI生成式创意工具",
+      "content": "发布AI驱动的创意生成功能，支持自动生成广告文案和素材。",
+      "impact": "中",
+      "source": "https://www.facebook.com/business/news"
+    },
     {
       "id": "xiaohongshu-1798443780124",
       "platform": "小红书/聚光",
@@ -1195,17 +1206,6 @@
       "content": "推出创新广告展示形式，提升用户互动率和转化效果。",
       "impact": "中",
       "source": "https://business.tiktok.com/updates"
-    },
-    {
-      "id": "douyin-1794555376730",
-      "platform": "抖音/巨量引擎",
-      "region": "domestic",
-      "date": "2026-11-13",
-      "type": "tool",
-      "title": "发布营销工具更新",
-      "content": "推出新版营销工具，优化广告主操作体验和效率。",
-      "impact": "低",
-      "source": "https://www.oceanengine.com/news"
     }
   ],
   "reports": [
