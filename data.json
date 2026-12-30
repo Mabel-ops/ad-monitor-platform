@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026/12/29 07:53:07",
+  "lastUpdate": "2026/12/30 07:36:48",
   "trends": [
     {
       "type": "new",
@@ -22,24 +22,24 @@
   ],
   "overview": {
     "marketSize": {
-      "value": "$13673亿",
-      "change": 11.2,
-      "changeText": "↑ 11.2% YoY"
+      "value": "$13720亿",
+      "change": 12,
+      "changeText": "↑ 12.2% YoY"
     },
     "ecpm": {
       "value": "¥43.1",
-      "change": -2.9,
-      "changeText": "↑ 6.8% MoM"
+      "change": 2.6,
+      "changeText": "↓ 1.1% MoM"
     },
     "aiRatio": {
-      "value": "46.9%",
-      "change": 14.8,
-      "changeText": "↑ 23.2% MoM"
+      "value": "44.1%",
+      "change": 19.4,
+      "changeText": "↑ 14.5% MoM"
     },
     "mobileRatio": {
-      "value": "77.8%",
-      "change": 2.7,
-      "changeText": "↑ 2.6% MoM"
+      "value": "78.7%",
+      "change": 0.4,
+      "changeText": "↑ 0.2% MoM"
     }
   },
   "marketShare": [
@@ -107,6 +107,28 @@
     }
   ],
   "updates": [
+    {
+      "id": "douyin-1798616208467",
+      "platform": "抖音/巨量引擎",
+      "region": "domestic",
+      "date": "2026-12-30",
+      "type": "tool",
+      "title": "发布营销工具更新",
+      "content": "推出新版营销工具，优化广告主操作体验和效率。",
+      "impact": "低",
+      "source": "https://www.oceanengine.com/news"
+    },
+    {
+      "id": "bilibili-1798616208467",
+      "platform": "B站商业化",
+      "region": "domestic",
+      "date": "2026-12-30",
+      "type": "policy",
+      "title": "调整平台政策",
+      "content": "更新广告投放政策和规则，规范平台生态。",
+      "impact": "中",
+      "source": "https://ad.bilibili.com/news"
+    },
     {
       "id": "meta-1798530787442",
       "platform": "Meta",
@@ -1184,28 +1206,6 @@
       "content": "推出新版营销工具，优化广告主操作体验和效率。",
       "impact": "中",
       "source": "https://ads.google.com/updates"
-    },
-    {
-      "id": "xiaohongshu-1794555376730",
-      "platform": "小红书/聚光",
-      "region": "domestic",
-      "date": "2026-11-13",
-      "type": "policy",
-      "title": "调整平台政策",
-      "content": "更新广告投放政策和规则，规范平台生态。",
-      "impact": "中",
-      "source": "https://ad.xiaohongshu.com/news"
-    },
-    {
-      "id": "tiktok-1794555376730",
-      "platform": "TikTok",
-      "region": "overseas",
-      "date": "2026-11-13",
-      "type": "product",
-      "title": "上线新广告形式",
-      "content": "推出创新广告展示形式，提升用户互动率和转化效果。",
-      "impact": "中",
-      "source": "https://business.tiktok.com/updates"
     }
   ],
   "reports": [
